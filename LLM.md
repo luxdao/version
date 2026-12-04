@@ -1,7 +1,7 @@
 # Hanzo Version
 
 ## Overview
-Go module: github.com/luxfi/version
+Go module: lux.network/version
 
 ## Tech Stack
 - **Language**: Go

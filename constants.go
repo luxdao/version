@@ -14,15 +14,15 @@ import (
 const (
 	Client = "luxd"
 	// RPCChainVMProtocol is the node<->plugin (rpcchainvm) wire-protocol version
-	// and the ONE canonical definition of it: github.com/luxfi/api/zap and the
-	// github.com/luxfi/vm plugin server both read RPCChainVMProtocol from here.
-	// (github.com/luxfi/node/version carries an independent copy of the same
+	// and the ONE canonical definition of it: lux.network/api/zap and the
+	// lux.network/vm plugin server both read RPCChainVMProtocol from here.
+	// (lux.network/node/version carries an independent copy of the same
 	// value; that duplicate should be collapsed to re-export THIS constant —
-	// node already requires github.com/luxfi/version and this module never
+	// node already requires lux.network/version and this module never
 	// imports node, so there is no cycle — so a future bump can never land on
 	// only one of the two. Both are 42 today, so no skew exists.)
 	//
-	// BUMP THIS on ANY change to a ZAP VM-wire struct (github.com/luxfi/api/zap
+	// BUMP THIS on ANY change to a ZAP VM-wire struct (lux.network/api/zap
 	// Encode/Decode: Initialize/SetState/Block/Quasar/...) that an existing peer
 	// cannot decode without the new code — a field inserted mid-struct, a
 	// reorder, a type change, or a removed field. APPENDING a new TRAILING field
@@ -42,9 +42,9 @@ const (
 
 // These variables are set at build time via ldflags from git tag:
 //
-//	go build -ldflags "-X github.com/luxfi/version.VersionMajor=1 \
-//	                   -X github.com/luxfi/version.VersionMinor=22 \
-//	                   -X github.com/luxfi/version.VersionPatch=19"
+//	go build -ldflags "-X lux.network/version.VersionMajor=1 \
+//	                   -X lux.network/version.VersionMinor=22 \
+//	                   -X lux.network/version.VersionPatch=19"
 //
 // Build with scripts/build.sh to automatically inject version from git tags.
 var (

@@ -1,4 +1,4 @@
-module github.com/luxfi/version
+module lux.network/version
 
 go 1.27.1
 

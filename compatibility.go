@@ -7,7 +7,7 @@ import (
 	"errors"
 	"time"
 
-	"github.com/luxfi/version/mockable"
+	"lux.network/version/mockable"
 )
 
 var (
